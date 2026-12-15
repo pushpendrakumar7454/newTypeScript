@@ -1,0 +1,85 @@
+// let a:number=23
+// console.log(typeof(a))
+
+// inference
+
+// let b=34 //inference
+
+//annotation
+
+// let a:string="start"
+
+
+// let products={
+//     name:"simple products",
+//     description:"this is a simple product",
+//     price:5600
+// }
+
+// products.name.toLowerCase()
+// products.price.toString()
+
+// console.log(products.price.toString())
+
+// array
+
+// let name=["alice","bob","chalie"]
+// console.log(name)
+// console.log(typeof(name))
+
+// let items:Array<string| number| boolean>=["sachin",34,true]
+
+// console.log(items)
+// console.log(typeof(items))
+
+
+//tuple
+
+// let location:[number,number]=[4567,2345]
+// location.push(100)
+// location.push("hello")
+
+
+// let user:[number,string]=[7384,'hello']
+
+
+//object type
+
+
+// let user:{
+//     name:string,
+//     email:string,
+//     age:number
+// }
+
+// user={
+//     name:"Alice",
+//     email:"alice@gmail.com",
+//     age:
+// }
+
+// console.log(user)
+
+// let user:{
+//     name:string,
+//     email:string,
+//     age?:number
+// }
+
+
+// user={
+//     name:"Alice",
+//     email:"alice@gmail.com",
+   
+// }
+
+// console.log(user)
+
+
+//typee alies
+
+//functions
+
+type Sum=(a:number,b:number)=>number
+
+const sum:Sum=(a,b)=>{return a+b}
