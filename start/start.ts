@@ -80,6 +80,16 @@
 
 //functions
 
-type Sum=(a:number,b:number)=>number
+// type Sum=(a:number,b:number)=>number
 
-const sum:Sum=(a,b)=>{return a+b}
+// const sum:Sum=(a,b)=>{return a+b}
+// console.log(sum(4,5))
+
+// const sum=(a:number,b:number):number=>{return a+b}
+// console.log(sum(5,6))
+
+function sum(a:number,b:number):number{
+    return a+b
+}
+
+console.log(sum(4,5))
