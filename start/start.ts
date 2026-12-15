@@ -101,8 +101,14 @@ type User={
     email:string
 }
 
-function greed(user:User){
-    return `Hello ${user.name}`
-}
+// function greed(user:User){
+//     return `Hello ${user.name}`
+// }
 
-console.log(greed({id:"1",name:"rahul",email:"rahul@gmail.com"}))
+// console.log(greed({id:"1",name:"rahul",email:"rahul@gmail.com"}))
+
+
+function greet(user:User):void{
+    console.log(`Hello ${user.name}`)
+}
+greet({id:"1",name:"rahul",email:"rahul@gmail.com"})
