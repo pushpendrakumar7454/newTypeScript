@@ -88,8 +88,21 @@
 // const sum=(a:number,b:number):number=>{return a+b}
 // console.log(sum(5,6))
 
-function sum(a:number,b:number):number{
-    return a+b
+// function sum(a:number,b:number):number{
+//     return a+b
+// }
+
+// console.log(sum(4,5))
+
+
+type User={
+    id:string,
+    name:string,
+    email:string
 }
 
-console.log(sum(4,5))
+function greed(user:User){
+    return `Hello ${user.name}`
+}
+
+console.log(greed({id:"1",name:"rahul",email:"rahul@gmail.com"}))
