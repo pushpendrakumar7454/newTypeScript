@@ -148,3 +148,25 @@ type User={
 // }
 
 // console.log(sumAll(1,2,3,4))
+
+// union type
+
+// type Password=string|number
+// let password:Password="hello"//string
+// console.log(password)
+// password=1234 //number
+// console.log(password)
+
+
+// uniun and literals
+
+// type httpMethod="GET" | "POST" | "DELETE" | "PATCH" | "PUT" |23
+
+// let method:httpMethod
+  //work on fixed values
+// method="GET"
+// method="POST"
+// method="DELETE"
+// method="PATCH"
+// method="PUT"
+// method=23
