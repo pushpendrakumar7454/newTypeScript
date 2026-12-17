@@ -108,7 +108,43 @@ type User={
 // console.log(greed({id:"1",name:"rahul",email:"rahul@gmail.com"}))
 
 
-function greet(user:User):void{
-    console.log(`Hello ${user.name}`)
-}
-greet({id:"1",name:"rahul",email:"rahul@gmail.com"})
+// function greet(user:User):void{
+//     console.log(`Hello ${user.name}`)
+// }
+// greet({id:"1",name:"rahul",email:"rahul@gmail.com"})
+
+
+//function optional parameter
+// function user(name:string,age?:number):string{
+//     return  `Hello your name is ${name} and your age is ${age}`
+// }
+
+
+// console.log(user("rahul",49))
+
+
+// function default parameter
+
+// function greet(name:string,age:number=20):string{
+//     return `hello ${name} your age is ${age}`
+// }
+
+// console.log(greet("arun",60))
+
+
+
+// functions rest parameter
+
+// function number(...num:number[]){
+//     return num
+// }
+
+// console.log(number(1,2,3,4,5))
+
+//program sum all numbers
+
+// function sumAll(...num:number[]){
+//     return num.reduce((acc,curr)=>acc+curr,0)
+// }
+
+// console.log(sumAll(1,2,3,4))
