@@ -231,3 +231,22 @@
 //   email: "manish@gmail.com",
 //   age: 59
 // })
+
+
+
+// interface   User{
+//   readonly _id:string,
+//   name:string,
+//   email:string,
+//   hassPassword:string
+
+// }
+
+
+// interface Admin extends User{
+//   role:"admin",
+//   permission:string[]
+
+// }
+
+// let user:Admin
