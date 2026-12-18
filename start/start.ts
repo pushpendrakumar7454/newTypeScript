@@ -170,28 +170,64 @@
 // method="PATCH"
 // method="PUT"
 // method=23
-type User={
-  readonly _id:string,
-  name:string,
-  email:string,
-  age:number
-}
+// type User={
+//   readonly _id:string,
+//   name:string,
+//   email:string,
+//   age:number
+// }
 
-type fetchData=
+// type fetchData=
 
-{status:200,user:User}|
-{status:401,user:User}
+// {status:200,user:User}|
+// {status:401,user:User}
 
-function getUserData():fetchData{
-     return{
-      status:200,
-      user:{
-        _id:"123",
-        name:"rahul",
-        email:"rahul@gmail.com",
-        age:40
-      }
-     }
-}
+// function getUserData():fetchData{
+//      return{
+//       status:200,
+//       user:{
+//         _id:"123",
+//         name:"rahul",
+//         email:"rahul@gmail.com",
+//         age:40
+//       }
+//      }
+// }
 
-console.log(getUserData())
+// console.log(getUserData())
+
+
+
+// type User={
+//   readonly _id:string,
+//   name:string,
+//   email:string,
+//   age:number
+// }
+
+
+// function greet(user?:User){
+//   return `Hello name is ${user?.name}`
+// }
+// console.log(greet())
+
+
+//nullish collasion 
+
+// type User = {
+//   readonly _id: string,
+//   name: string,
+//   email: string,
+//   age: number
+// }
+
+// function greet(user?: User) {
+//   console.log(`hello ${user?.name ?? "arun"}`)
+// }
+
+// greet({
+//   _id: "123",
+//   name: "manish",
+//   email: "manish@gmail.com",
+//   age: 59
+// })
