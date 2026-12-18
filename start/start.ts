@@ -250,3 +250,18 @@
 // }
 
 // let user:Admin
+
+//generics
+
+
+function getFirstELement<T>(arr:T[]):T|undefined{
+  return arr[0]
+
+}
+
+
+let first=getFirstELement(["a","b","c","d",1])
+
+if(typeof first=="string"){
+  first?.toUpperCase()
+}
