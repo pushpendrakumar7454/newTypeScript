@@ -254,14 +254,31 @@
 //generics
 
 
-function getFirstELement<T>(arr:T[]):T|undefined{
-  return arr[0]
+// function getFirstELement<T>(arr:T[]):T|undefined{
+//   return arr[0]
 
-}
+// }
 
 
-let first=getFirstELement(["a","b","c","d",1])
+// let first=getFirstELement(["a","b","c","d",1])
 
-if(typeof first=="string"){
-  first?.toUpperCase()
-}
+// if(typeof first=="string"){
+//   first?.toUpperCase()
+// }
+
+
+
+// utility
+
+
+// interface User{
+//   readonly _id:string,
+//   name:string,
+//   email:string,
+//   hashPassword:string,
+//   dob:Date,
+//   createdAt:Date,
+//   updateAt:Date
+// }
+
+// type UserRequestBod=Pick<User ,"name"|"dob">
