@@ -281,4 +281,11 @@
 //   updateAt:Date
 // }
 
-// type UserRequestBod=Pick<User ,"name"|"dob">
+// type UserRequestBod=Pick<User ,"name"|"dob"> //pick krke
+// type UserRespence=Omit<User, "name"|"dob"> //chhod ke 
+// type updateUser=Partial<User>
+// type ReadOnlyUser=Readonly<User>
+// type RequiredUser=Required<User>
+
+// type UserName=string|number|null|undefined
+// type definitedUser=NonNullable<UserName>
