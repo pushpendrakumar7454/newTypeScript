@@ -289,3 +289,24 @@
 
 // type UserName=string|number|null|undefined
 // type definitedUser=NonNullable<UserName>
+
+
+interface User{
+  name:string,
+  email:string,
+  getData():string|undefined
+}
+
+class getUserData implements User{
+  name: string;
+  email: string;
+  getData(): string | undefined {
+      return this.name
+  }
+
+
+  constructor(email:string,name:string){
+    this.name=name
+    this.email=email
+  }
+}
