@@ -310,3 +310,5 @@ class getUserData implements User{
     this.email=email
   }
 }
+
+const user=new getUserData("arun","arun@gmail.com")
