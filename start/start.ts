@@ -311,4 +311,5 @@ class getUserData implements User{
   }
 }
 
+
 const user=new getUserData("arun","arun@gmail.com")
