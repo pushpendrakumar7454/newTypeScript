@@ -291,25 +291,25 @@
 // type definitedUser=NonNullable<UserName>
 
 
-interface User{
-  name:string,
-  email:string,
-  getData():string|undefined
-}
+// interface User{
+//   name:string,
+//   email:string,
+//   getData():string|undefined
+// }
 
-class getUserData implements User{
-  name: string;
-  email: string;
-  getData(): string | undefined {
-      return this.name
-  }
-
-
-  constructor(email:string,name:string){
-    this.name=name
-    this.email=email
-  }
-}
+// class getUserData implements User{
+//   name: string;
+//   email: string;
+//   getData(): string | undefined {
+//       return this.name
+//   }
 
 
-const user=new getUserData("arun","arun@gmail.com")
+//   constructor(email:string,name:string){
+//     this.name=name
+//     this.email=email
+//   }
+// }
+
+
+// const user=new getUserData("arun","arun@gmail.com")
